@@ -147,3 +147,15 @@ PCS claim builder math: 1% of 300K shipments × $10 = $30K/yr; 5% = $150K/yr. Sm
 - https://rivetsinventory.com/ ; https://www.claimfrog.com/pricing
 - https://www.honestmos.com/tools/ppm-dity-tracker
 - https://carphotochecklist.com/use-cases/lease-return/
+
+---
+# Round 5 — PCS claim app feature check (2026-11-30)
+- Photo valuation: feasible. Exists for home insurance (SaveOr, Homvi, ClaimReady, Scanlily, Snap Inventory) — none military-specific.
+- PCS rules that shape features (2026 claims guide / DP3 rules):
+  - Mover liability cap: greater of $10,000 or $6/lb × shipment weight, max $75,000 (older shipments: $5K or $4/lb, max $50K).
+  - Items worth >$100/lb are capped at $100/lb unless listed on the high-value inventory sheet AT PICKUP.
+  - Over-cap or disputed amounts → military claims office, which pays depreciated value or repair cost only.
+  - Member may reject a settlement and transfer the disputed part to the claims office.
+- AI cost estimate (Opus 5.5 $4/$20 per M tokens; ~1,600 input + ~300 output tokens per photo, token count approximate): ≈ $0.012/photo.
+- Sending messages on the user's behalf: not recommended — claims go through the government system under the member's own login; app drafts, member sends.
+Sources: https://media.defense.gov/2026/May/18/2003933197/-1/-1/0/2022%20CLAIMS%20LIABILITY%20BUSINESS%20RULES%20-%20V1.3%20(25%20JULY%2022).PDF ; https://www.ppa.mil/Your-Move/The-Claims-Process/ ; https://www.scanlily.com/en/features/ai-inventory-valuation ; https://www.saveor.com/
