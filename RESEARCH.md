@@ -159,3 +159,14 @@ PCS claim builder math: 1% of 300K shipments × $10 = $30K/yr; 5% = $150K/yr. Sm
 - AI cost estimate (Opus 5.5 $4/$20 per M tokens; ~1,600 input + ~300 output tokens per photo, token count approximate): ≈ $0.012/photo.
 - Sending messages on the user's behalf: not recommended — claims go through the government system under the member's own login; app drafts, member sends.
 Sources: https://media.defense.gov/2026/May/18/2003933197/-1/-1/0/2022%20CLAIMS%20LIABILITY%20BUSINESS%20RULES%20-%20V1.3%20(25%20JULY%2022).PDF ; https://www.ppa.mil/Your-Move/The-Claims-Process/ ; https://www.scanlily.com/en/features/ai-inventory-valuation ; https://www.saveor.com/
+
+---
+# Round 6 — Partial PPM (DITY) + calculators (2026-11-30)
+- Partial PPM: still exists (official PPA 2026 PPM quick reference + fact sheet). Paid on the weight you move yourself.
+- Incentive: 100% of Government Constructed Cost (GCC). Temporary 130% rate (May 15–Sep 30, 2025) expired.
+- Payment limited to actual weight on certified weight tickets, capped at weight allowance. No weight tickets → no incentive, actual-cost reimbursement only (af.mil guidance).
+- Profit (payment − expenses) is taxable (ppa.mil). Advance up to 60% (secondary source).
+- Settlement due 45 days after move (secondary sources only — UNVERIFIED).
+- GCC is computed by the government; third-party calculators only approximate it.
+- Calculator competitors (all free): MilPayTools, MyBaseGuide, VetCalc, HonestMOS (PPM tracker too), PCS Pay It Forward, many PPM-only calculators. Their rates disagree (MALT $0.205/$0.21/$0.22 per mile; TLE 14 vs 21 days).
+Sources: https://media.defense.gov/2026/Mar/30/2003904395/-1/-1/0/PersonallyProcuredMoves_QuickReferenceGuide.PDF ; https://media.defense.gov/2026/Mar/30/2003904395/-1/-1/1/PERSONALLYPROCUREDMOVES_FACTSHEET_FEB2026.PDF ; https://www.ppa.mil/Your-Move/Personally-Procured-Moves/ ; https://www.military.com/still-pcsing-dont-forget-these-tips-to-protect-your-money-and-your-move ; https://www.milpaytools.com/calculators/pcs ; https://mybaseguide.com/tools/pcs-entitlements-estimator ; https://vetcalc.org/calculators/pcs/ ; https://www.honestmos.com/tools/ppm-dity-tracker

@@ -14,4 +14,6 @@ Phase 0 — Research / scope. Clean slate as of 2026-11-30.
 - Product scope: competitor check killed deposit, FSA, PPM ideas. Only narrow gap: PCS claim builder (~$10 price anchor). Rule: every idea competitor-checked before presenting.
 
 ## Decisions not in SPEC.md
+- Product: PCS claim app. Pricing model A: free inventory/valuable-item warning; $19.99 unlock for claim tools.
+- App drafts messages; never sends or files on the user's behalf.
 - Own repo, zero overlap with Soma app (carried over).
