@@ -95,9 +95,29 @@ DP3 Claims Liability Business Rules, 2026 Tender of Service Change 3.
 3. Stage detail (checklist + tips) → 4. Inventory (rooms → items) → 5. Item detail →
 6. Delivery-day mode → 7. Claim builder → 8. PPM tracker → 9. Messages → 10. Deadlines → 11. Settings/export.
 
-## Platform — OPEN DECISION (see STATE.md)
-Photos are legal evidence; they must never be lost → cloud backup is required.
-Payments and AI valuation need a small server. Either option below needs that.
+## Platform — DECIDED: native iPhone app
+- Swift + SwiftUI, Apple frameworks only (no third-party packages) — fewer failure points, Apple-native look.
+- Minimum iOS version: set at project setup from Apple's current adoption data.
+- Storage: on device + the user's own private iCloud (SwiftData/CloudKit). No account, no sign-up.
+  Photos survive phone loss/replacement via iCloud. (Verify privacy-label treatment at build time.)
+- Payments: Apple In-App Purchase (required for digital unlocks) — consumable "Move Pass" $19.99 per move.
+- AI value estimates: small server proxy (holds the AI key). Photos sent only when user taps
+  "Estimate value", not stored after processing. Disclosed in privacy label + policy.
+- Accessibility: Dynamic Type, VoiceOver, dark mode from day one.
+
+## App Store trust plan
+1. **Seller = company, not a person.** Enroll in Apple Developer Program as an LLC
+   (needs legal entity + free D-U-N-S number; allow 1–2+ weeks). Company name shows as seller.
+2. **No government look.** No seals, insignia, branch logos, or "official" wording.
+   Branch names are DoD-protected marks in commerce — use "military families" in name, icon,
+   and marketing. Non-endorsement disclaimer in app, App Store page, and website.
+3. **Ethics clearance first.** Matt is a DoD civilian: get written guidance from his agency
+   ethics counselor (outside activity, no official title, no nonpublic info; movers are DoD contractors).
+4. **Privacy as a feature.** No account, no SSN/orders, data in user's iCloud, plain-English policy.
+5. **Sources visible.** Every tip shows its official source and verified date.
+6. **Real reviews at launch.** TestFlight beta with 20–50 military families before release;
+   in-app review prompt only after a success moment (e.g., claim packet exported).
+7. **Honest framing.** "Organizes your claim" — never "legal advice" or "guaranteed payout".
 
 ## Out of scope (v1)
 Filing in DPS/MilMove for the user, holding government logins, success fees,
@@ -105,13 +125,16 @@ general entitlement calculators (DLA, MALT, per diem, TLE — free elsewhere),
 civilian moves, Android-specific features (decide with platform).
 
 ## Build phases (one per session; stop at each gate)
-- **Phase 1 — Rules + content data:** rules file + first 30 verified tips. Gate: Matt approves every item.
+- **Phase 0 — Setup (Matt):** Mac with current Xcode; Apple Developer enrollment (LLC route);
+  ethics counselor guidance; connect Mac to Claude. Gate: empty app runs on Matt's iPhone.
+- **Phase 1 — Rules + content data** (can run in cloud): rules file + first 30 verified tips.
+  Gate: Matt approves every item.
 - **Phase 2 — Timeline + checklist + tips UI.** Gate: Matt walks a full move on iPhone, finds it clear.
-- **Phase 3 — Photo inventory + cloud backup.** Gate: 100 photos survive app delete/reinstall.
-- **Phase 4 — AI valuable-item warning + value estimates.** Gate: tested on 50 real household items; flags reviewed.
+- **Phase 3 — Photo inventory + iCloud backup.** Gate: 100 photos survive delete/reinstall.
+- **Phase 4 — AI valuable-item warning + value estimates (server proxy).** Gate: 50 real items tested.
 - **Phase 5 — Delivery mode, claim builder, deadlines, message drafts, export.**
 - **Phase 6 — PPM tracker.**
-- **Phase 7 — Payments ($19.99 unlock) + launch.**
+- **Phase 7 — In-App Purchase, TestFlight beta, App Store submission.**
 
 ## Acceptance tests (on iPhone)
 1. New user reaches "your next step" in under 60 seconds.
@@ -119,5 +142,5 @@ civilian moves, Android-specific features (decide with platform).
 3. Pickup date May 20, 2026 + delivery June 10, 2026 → notice due Dec 7, 2026; claim due by the earlier 12-month date (May 20, 2027).
 4. A 5 lb, $1,500 item triggers the high-value warning ($300/lb > $100/lb).
 5. 8,000 lb shipment shows $48,000 coverage cap.
-6. Photos still present after deleting and reinstalling the app.
+6. Photos still present after deleting and reinstalling the app (restored from iCloud).
 7. App never asks for SSN, DoD ID, or orders upload.
