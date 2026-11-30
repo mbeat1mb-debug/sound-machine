@@ -117,3 +117,33 @@ Thesis: people pay fastest to recover money they're about to lose on a deadline.
 - https://www.housingwire.com/articles/ownwell-property-tax-appeal-funding/
 - https://getfedcompass.com/
 - https://www.cnbc.com/2023/02/23/business/gift-cards-unused/index.html
+
+---
+# Round 4 — Competitor check (2026-11-30)
+## CORRECTION: PCS deadlines (official, ppa.mil + Feb 2026 DoD factsheet)
+- Notice of loss/damage in DPS: 180 days from delivery (preserves full replacement value). NOT 75 days — earlier figure was outdated.
+- Itemized claim: 9 months (older shipments) or 12 months (May 15, 2026+; sources split on pickup vs delivery date).
+- Transfer disputed claim to military claims office: 2 years.
+
+## Results
+| Idea | Competitors found | Verdict |
+|---|---|---|
+| Rental deposit recovery | TenantCircle ($19.99 bundle), Vorby, SteadyFile (free); letter generators LeaseLenses ($29), TenantShield ($39), several free | DEAD — crowded |
+| FSA Burn-Down | FSA Store free deadline tool; administrator apps; free templates | DEAD |
+| PCS photo inventory | NextStation Pro ($9.99/move, includes HHG photo inventory), Sortly, Itemtopia, free Plan My Move | Crowded |
+| PCS claim builder (notice → itemized FRV claim → MCO transfer) | None found specific to military claims; generic insurance-claim inventory apps (Rivets, Claimfrog $7/mo, Wardkeep) | Narrow gap; price anchor ~$10/move |
+| PPM/DITY tracker (new) | Many free calculators; HonestMOS tracker | DEAD |
+| Car lease-return damage dispute (new) | carphotochecklist.com, LeaseEnd guides | Crowded-ish |
+
+PCS claim builder math: 1% of 300K shipments × $10 = $30K/yr; 5% = $150K/yr. Small.
+
+## Round 4 sources
+- https://www.ppa.mil/Your-Move/The-Claims-Process/
+- https://media.defense.gov/2026/Mar/30/2003904392/-1/-1/1/PERSONALPROPERTYCLAIMS_FACTSHEET_FEB2026.PDF
+- https://tenantcircle.com/ ; https://vorby.com/protect-security-deposit ; https://steadyfile.com/blog/security-deposit-move-in-move-out-records
+- https://www.leaselenses.com/tools/security-deposit-demand-letter ; https://gettenantshield.com/
+- https://www.prweb.com/releases/fsa-store-launches-new-flexible-spending-account-fsa-deadline-tool-and-tips-to-help-consumers-avoid-forfeiting-unused-funds-to-december-31-deadline-302319689.html
+- https://nextstationapp.com/ ; https://blog.ahrn.com/4-apps-to-use-during-your-pcs/
+- https://rivetsinventory.com/ ; https://www.claimfrog.com/pricing
+- https://www.honestmos.com/tools/ppm-dity-tracker
+- https://carphotochecklist.com/use-cases/lease-return/
