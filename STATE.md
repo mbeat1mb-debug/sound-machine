@@ -1,11 +1,17 @@
 # STATE
 
 ## Current phase
-Phase 0 — SPEC.md v1 DRAFT written; awaiting Matt's approval. No code yet.
+Phase 0 (Matt: LLC, D-U-N-S, Apple enrollment, ethics, Mac) + Phase 1 (content) in progress.
 
 ## Done
 - All app code removed (index.html, js/, sounds/, style.css, icons, manifest).
 - RESEARCH.md: baby-sleep niche revenue check.
+
+## Phase 1 status
+- content/rules.json (15 rules) + content/tips.json (32 tips): all DRAFT/needs_source, none verified or approved.
+- Blocker: .mil sites return 403 to cloud servers (even with allowed network). Matt saves source PDFs to content/sources/ (list in content/README.md); then Claude verifies.
+- Cloud env 'sound-machine' created with .mil hosts allowed (sites still block at their end).
+- Todoist project 'PCS Move Money App' tracks Matt's tasks.
 
 ## Recoverable
 - Old sound machine (Phases 1–3: audio engine verified on iPhone; lock-screen + timer built, not device-tested) at commit c64760c. Worth reusing if the new product includes sounds — the iOS lock-screen audio routing was the hard part.

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "rulesVersion": "2026-11-30-draft",
+  "note": "Every rule must be verified against the full official document before shipping. status: draft = official source identified, exact wording seen in search excerpts only; verified = full source read and matched.",
+  "rules": [
+    {
+      "id": "claim.notice.days",
+      "label": "Notice of loss or damage to mover",
+      "value": 180, "unit": "days", "from": "delivery",
+      "effect": "Filing within this window preserves Full Replacement Value.",
+      "source": {"title": "PPA — The Claims Process", "url": "https://www.ppa.mil/Your-Move/The-Claims-Process/"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "claim.itemized.months.before",
+      "label": "Itemized claim deadline (shipments picked up on or before 2026-05-14)",
+      "value": 9, "unit": "months", "from": "pickup_or_delivery_conflict", "appliesIf": {"pickupOnOrBefore": "2026-05-14"},
+      "conflict": "PPA page ties the cutoff to pickup date; a March 2026 Army fact sheet ties it to delivery date. App uses the earlier resulting deadline.",
+      "source": {"title": "PPA — The Claims Process", "url": "https://www.ppa.mil/Your-Move/The-Claims-Process/"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "claim.itemized.months.after",
+      "label": "Itemized claim deadline (shipments picked up on or after 2026-05-15)",
+      "value": 12, "unit": "months", "from": "pickup_or_delivery_conflict", "appliesIf": {"pickupOnOrAfter": "2026-05-15"},
+      "conflict": "Same pickup-vs-delivery conflict as above. App uses the earlier resulting deadline.",
+      "source": {"title": "PPA — The Claims Process", "url": "https://www.ppa.mil/Your-Move/The-Claims-Process/"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "claim.late.effect",
+      "label": "Claims filed after the deadline",
+      "value": "depreciated_value_only",
+      "source": {"title": "PPA — The Claims Process", "url": "https://www.ppa.mil/Your-Move/The-Claims-Process/"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "claim.mco.transfer.years",
+      "label": "Transfer disputed claim to Military Claims Office",
+      "value": 2, "unit": "years", "from": "delivery",
+      "source": {"title": "PPA — The Claims Process", "url": "https://www.ppa.mil/Your-Move/The-Claims-Process/"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "liability.cap.current",
+      "label": "Mover maximum liability per shipment",
+      "formula": "max(10000, 6.00 * shipment_weight_lb), capped at 75000",
+      "source": {"title": "Household Goods Claims Package (2026)", "url": "https://stjececmsdusgva001.blob.core.usgovcloudapi.net/public/documents/CLAIMS_PKG_HHG_DPS_FINAL_2026.pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "liability.cap.legacy",
+      "label": "Mover maximum liability (older shipments)",
+      "formula": "max(5000, 4.00 * shipment_weight_lb), capped at 50000",
+      "open": "Effective-date cutoff between legacy and current cap not yet confirmed.",
+      "source": {"title": "DP3 Claims Liability Business Rules", "url": "https://www.business.ustranscom.mil/dp3/docs/otherpdfs/0810+2023_Business_Rules/2023%20DP3%20Claims%20Liability%20Business%20Rules%20(23%20March%202023).pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "highvalue.threshold",
+      "label": "High-value item limit unless listed on high-value inventory at pickup",
+      "value": 100, "unit": "usd_per_lb",
+      "source": {"title": "Army — ABCs of Claims", "url": "https://home.army.mil/okinawa/3716/1475/0907/ABCs_of_Claims_2021-01.pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "mco.overcap.payment",
+      "label": "Military Claims Office payment on over-cap or transferred items",
+      "value": "lesser_of_depreciated_value_or_repair_cost",
+      "source": {"title": "Household Goods Claims Package (2026)", "url": "https://stjececmsdusgva001.blob.core.usgovcloudapi.net/public/documents/CLAIMS_PKG_HHG_DPS_FINAL_2026.pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "inconvenience.rate",
+      "label": "Inconvenience claim daily rate (pickup on or after 2026-05-15)",
+      "member": "100% of local M&IE", "dependent": "75% of local M&IE each",
+      "option": "Per diem without receipts, or actual expenses with receipts, for the first 7 days",
+      "source": {"title": "Inconvenience Claims Fact Sheet (Mar 2026)", "url": "https://download.militaryonesource.mil/12038/MOS/Factsheets/UpdatedInconvenienceClaimsFactSheet.pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "inconvenience.mover.timeline",
+      "label": "Mover must acknowledge / pay inconvenience claim",
+      "acknowledge": "5 business days", "pay": "30 calendar days",
+      "source": {"title": "Inconvenience Claims Fact Sheet (Mar 2026)", "url": "https://download.militaryonesource.mil/12038/MOS/Factsheets/UpdatedInconvenienceClaimsFactSheet.pdf"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "pov.late",
+      "label": "Privately owned vehicle delivered late",
+      "value": 30, "unit": "usd_per_day", "maxDays": 7, "max": 210,
+      "source": {"title": "Source to confirm (seen in search summary only)", "url": null},
+      "status": "needs_source", "verified": null
+    },
+    {
+      "id": "ppm.incentive",
+      "label": "PPM incentive",
+      "value": "100% of Government Constructed Cost for actual weight moved, up to weight allowance",
+      "source": {"title": "PPM Quick Reference Guide (2026)", "url": "https://media.defense.gov/2026/Mar/30/2003904395/-1/-1/0/PersonallyProcuredMoves_QuickReferenceGuide.PDF"},
+      "status": "draft", "verified": null
+    },
+    {
+      "id": "ppm.closeout",
+      "label": "PPM closeout deadline",
+      "value": "varies by service",
+      "open": "Army ~45 days from completion; Navy 45 days from pickup if advance taken; USMC 30 days from advance — all from secondary sources. Must confirm from each service's official handout.",
+      "source": {"title": "Navy PPM Handout v11", "url": "https://www.navsup.navy.mil/Portals/65/HHG/Documents/PPM/PPM%20Handout%20V.11.pdf"},
+      "status": "needs_source", "verified": null
+    },
+    {
+      "id": "weight.excess",
+      "label": "Excess weight",
+      "value": "Member pays excess weight charges; weight estimates cannot be used to dispute them",
+      "source": {"title": "Navy — Joint (Dual Military) Move", "url": "https://www.navsup.navy.mil/Portals/65/HHG/Documents/DPS/Joint_dual_military_Moves.pdf"},
+      "status": "draft", "verified": null
+    }
+  ]
+}
