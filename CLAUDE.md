@@ -12,7 +12,7 @@ Clean slate (2026-11-30). Sound/audio product ideas are permanently excluded by 
 
 ## Phase-gated build order
 - **Phase 0 — Research / scope (current):** see RESEARCH.md. Gate: user approves a rewritten SPEC.md.
-- Build phases get defined in SPEC.md once scope is approved.
+- Build phases are listed in SPEC.md (Phases 1–7); start only after SPEC approval.
 
 Do not start the next phase without explicit go-ahead. At the end of each phase, update STATE.md.
 

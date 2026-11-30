@@ -1,7 +1,7 @@
 # STATE
 
 ## Current phase
-Phase 0 — Research / scope. Clean slate as of 2026-11-30.
+Phase 0 — SPEC.md v1 DRAFT written; awaiting Matt's approval. No code yet.
 
 ## Done
 - All app code removed (index.html, js/, sounds/, style.css, icons, manifest).
@@ -10,8 +10,11 @@ Phase 0 — Research / scope. Clean slate as of 2026-11-30.
 ## Recoverable
 - Old sound machine (Phases 1–3: audio engine verified on iPhone; lock-screen + timer built, not device-tested) at commit c64760c. Worth reusing if the new product includes sounds — the iOS lock-screen audio routing was the hard part.
 
-## Open decision
-- Product scope: competitor check killed deposit, FSA, PPM ideas. Only narrow gap: PCS claim builder (~$10 price anchor). Rule: every idea competitor-checked before presenting.
+## Open decisions
+- Approve SPEC.md v1.
+- Platform: (A) installable web app + small server [recommended for v1], (B) native iPhone app, (C) cross-platform. Native iOS cannot be built in this cloud environment (no Mac/Xcode).
+- Server/storage provider for photo backup, payments, AI (e.g., Vercel + storage, or Supabase) — new dependency, needs Matt's OK.
+- Confirm PPM closeout deadlines per service from official handouts.
 
 ## Decisions not in SPEC.md
 - Product: PCS claim app. Pricing model A: free inventory/valuable-item warning; $19.99 unlock for claim tools.
