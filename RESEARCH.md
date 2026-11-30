@@ -84,3 +84,36 @@ Filter: (1) audience already pays, (2) Matt has an edge, (3) cheap web app, (4) 
 - https://fed-spend.com/blog/govwin-govspend-govtribe-bloomberg-pricing-compared-2026
 - https://www.owler.com/company/endel/competitors
 - https://www.snugsafe.com/all-posts
+
+---
+# Round 3 — "Money with a deadline" (2026-11-30)
+Sound-based ideas are permanently excluded (user direction).
+Thesis: people pay fastest to recover money they're about to lose on a deadline.
+
+## 1. MoveBack — get your money back after a move (PCS claims + rental deposits)
+- PCS: see Round 2 (30K–63K damage claims/yr, 75-day full-replacement window).
+- Deposits: Zillow 2024 — 42% full refund, 20% most, 20% some, 10% none → 50% lose part or all.
+- Avg deposit ~$600–$795 (sources vary). Documentation: 50% full refund vs 41% without (secondary data).
+- Product: move-in photo log → move-out report → state deadline countdown → auto demand letter citing state law → small-claims packet. Same flow serves PCS families (most rent off-base).
+- Price: $19–$29 per move.
+
+## 2. FSA Burn-Down
+- EBRI (2024 data): ~4 in 10 FSA holders forfeit; avg $404. Money est. $4–5B/yr total.
+- Product: plan-year deadline countdown, balance, eligible-item matching, receipt capture.
+- Weakness: willingness to pay unproven; FSA Store is free. Likely affiliate revenue, not subscription.
+
+## Dropped
+- Property tax appeal: Ownwell (25–35% of savings, $50M raised) + $49–$99 flat DIY competitors.
+- FERS retirement planner: FedCompass, MyFedPath, PARCO are free.
+- Gift-card tracker: $21–23B unspent, but cards aren't "lost" on a deadline; weak urgency.
+
+## Round 3 sources
+- https://www.zillow.com/ (via rapideyeinspections.com/research/security-deposit-statistics/)
+- https://www.joinroost.com/post/security-deposit-statistics-research-roost
+- https://money.yahoo.com/2013-01-29-security-deposit-refund.html
+- https://www.ebri.org/content/about-four-in-10-fsa-accountholders-forfeited-unused-funds-to-employers--ebri-finds
+- https://money.com/unspent-fsa-money-forfeit/
+- https://taxfightback.com/articles/competitor-comparisons/ownwell-review
+- https://www.housingwire.com/articles/ownwell-property-tax-appeal-funding/
+- https://getfedcompass.com/
+- https://www.cnbc.com/2023/02/23/business/gift-cards-unused/index.html
