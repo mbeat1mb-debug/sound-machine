@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "stages": [
+    {"id":"orders","title":"Orders","summary":"You have orders. Set up your move and keep what matters out of the truck.","checklist":[
+      {"id":"orders.setup","text":"Enter your move type and pickup date","tipId":null},
+      {"id":"orders.donotpack","text":"Start a do-not-pack pile","tipId":"survey.walkthrough"}]},
+    {"id":"book","title":"Book","summary":"Book your shipment and declare pro-gear so it doesn't count against your weight.","checklist":[
+      {"id":"book.progear","text":"Declare pro-gear in MilMove or DPS","tipId":"progear.declare"},
+      {"id":"book.weight","text":"Compare your estimate to your weight allowance","tipId":"weight.excess"}]},
+    {"id":"survey","title":"Survey","summary":"The mover estimates your weight. Show them what goes, what's pro-gear, and what stays.","checklist":[
+      {"id":"survey.done","text":"Complete the pre-move survey","tipId":"survey.format"},
+      {"id":"survey.piles","text":"Point out pro-gear and do-not-pack items","tipId":"survey.walkthrough"}]},
+    {"id":"pickup","title":"Pack and pickup","summary":"Get valuables on the right list before anything leaves the house.","checklist":[
+      {"id":"pickup.photos","text":"Photograph every room and valuable item","tipId":"inventory.serials"},
+      {"id":"pickup.highvalue","text":"List high-value items on the high-value inventory","tipId":"highvalue.sheet"},
+      {"id":"pickup.progear","text":"Check M-PRO and S-PRO labels","tipId":"progear.labels"},
+      {"id":"pickup.sign","text":"Confirm pro-gear credit before signing","tipId":"progear.credit"}]},
+    {"id":"transit","title":"In transit","summary":"Your things are on the road. If the mover misses a date, you may be owed money.","checklist":[
+      {"id":"transit.receipts","text":"Keep receipts while you wait","tipId":"ic.choice"}]},
+    {"id":"delivery","title":"Delivery","summary":"Check everything off and note damage before the driver leaves.","checklist":[
+      {"id":"delivery.checkoff","text":"Check off every inventory number","tipId":"delivery.checkoff"},
+      {"id":"delivery.damage","text":"Note damage before signing","tipId":"delivery.sign"}]},
+    {"id":"claim","title":"Claim","summary":"Notify the mover, then file your itemized claim before the deadline.","checklist":[
+      {"id":"claim.notice","text":"Send your notice of loss or damage","tipId":"claim.notice"},
+      {"id":"claim.itemized","text":"File your itemized claim","tipId":"claim.itemized"}]},
+    {"id":"inconvenience","title":"Late mover","summary":"Missed pickup or delivery? File an inconvenience claim with the mover.","checklist":[
+      {"id":"ic.file","text":"File an inconvenience claim if a date was missed","tipId":"ic.what"}]},
+    {"id":"ppm","title":"Moving yourself (PPM)","summary":"You're paid for the weight you move. Weight tickets and receipts are everything.","checklist":[
+      {"id":"ppm.tickets","text":"Get empty and full weight tickets for each vehicle","tipId":"ppm.tickets"},
+      {"id":"ppm.receipts","text":"Save every receipt","tipId":"ppm.receipts"}]}
+  ]
+}

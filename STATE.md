@@ -13,6 +13,12 @@ Phase 0 (Matt: LLC, D-U-N-S, Apple enrollment, ethics, Mac) + Phase 1 (content) 
 - Cloud env 'sound-machine' created with .mil hosts allowed (sites still block at their end).
 - Todoist project 'PCS Move Money App' tracks Matt's tasks.
 
+## Phase 2 status (started early at Matt's direction)
+- app/MoveCore: rules/content/deadline/coverage engine — compiles, 10 tests pass (Linux Swift 6.0.3 at /opt/swift).
+- app/MoveMoney.swiftpm: SwiftUI onboarding, home/timeline, stage checklist + tips, deadlines, settings. NOT compiled yet (needs Mac/Xcode).
+- Release builds show only verified+approved tips; debug shows drafts labeled.
+- Mac Remote Control: folder 'pscapp' listed but not offered to cloud (reason unknown; try updating Claude app).
+
 ## Recoverable
 - Old sound machine (Phases 1–3: audio engine verified on iPhone; lock-screen + timer built, not device-tested) at commit c64760c. Worth reusing if the new product includes sounds — the iOS lock-screen audio routing was the hard part.
 
