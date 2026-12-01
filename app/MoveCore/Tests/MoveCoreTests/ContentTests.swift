@@ -7,7 +7,7 @@ final class ContentTests: XCTestCase {
         .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("content")
 
     func testBundledCopyMatchesRepoContent() throws {
-        let bundled = Bundle.module.url(forResource: "Resources", withExtension: nil)!
+        let bundled = Bundle.module.url(forResource: "ContentData", withExtension: nil)!
         for f in ["tips.json", "rules.json", "stages.json"] {
             XCTAssertEqual(try Data(contentsOf: bundled.appendingPathComponent(f)),
                            try Data(contentsOf: repoContent.appendingPathComponent(f)),

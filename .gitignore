@@ -4,3 +4,8 @@
 xcuserdata/
 DerivedData/
 .DS_Store
+
+# Xcode per-user state
+.swiftpm/
+xcuserdata/
+.build/

@@ -103,7 +103,7 @@ public struct ContentStore: Sendable {
 
     /// Loads the bundled content. `includeDrafts` is for internal builds only.
     public static func bundled(includeDrafts: Bool) throws -> ContentStore {
-        try load(from: Bundle.module.url(forResource: "Resources", withExtension: nil)!, includeDrafts: includeDrafts)
+        try load(from: Bundle.module.url(forResource: "ContentData", withExtension: nil)!, includeDrafts: includeDrafts)
     }
 
     public static func load(from folder: URL, includeDrafts: Bool) throws -> ContentStore {
