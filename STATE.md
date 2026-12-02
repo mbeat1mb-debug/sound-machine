@@ -9,7 +9,7 @@ Phase 0 (Matt: LLC, D-U-N-S, Apple enrollment, ethics, Mac) + Phase 1 (content) 
 
 ## Phase 1 status
 - content/rules.json (15 rules) + content/tips.json (32 tips): all DRAFT/needs_source, none verified or approved.
-- content/sources/: 14 of 16 saved (2026-12-01/02). Missing: mos-inconvenience-2026 and DP3 claims rules (2026 in force; 2027 posted) — links in content/README.md; browser downloads stopped working. 3 MOS fact sheets moved to media.defense.gov; mos-ppm = same file as ppm-quick-reference. Next: Claude verifies items against these.
+- content/sources/: all 16 README items saved (2026-12-02); 3 MOS fact sheets moved to media.defense.gov; mos-ppm = same file as ppm-quick-reference. DP3 claims rules: 2027 edition saved; 2026 edition (in force until 14 May 2027) still needed — business.ustranscom.mil won't load from Matt's Mac. Next: Claude verifies items against sources.
 - Cloud env 'sound-machine' created with .mil hosts allowed (sites still block at their end).
 - Todoist project 'PCS Move Money App' tracks Matt's tasks.
 
