@@ -9,13 +9,14 @@ Phase 0 (Matt: LLC, D-U-N-S, Apple enrollment, ethics, Mac) + Phase 1 (content) 
 
 ## Phase 1 status
 - content/rules.json (15 rules) + content/tips.json (32 tips): all DRAFT/needs_source, none verified or approved.
-- Blocker: .mil sites return 403 to cloud servers (even with allowed network). Matt saves source PDFs to content/sources/ (list in content/README.md); then Claude verifies.
+- content/sources/: 12 of 16 saved 2026-12-01 via the Mac's built-in browser. Missing: mos-inventory-tips-2026, mos-inconvenience-2026, mos-ppm-2026 (URLs 404), dp3-claims-liability-rules (site timed out). Next: Claude verifies items against these.
 - Cloud env 'sound-machine' created with .mil hosts allowed (sites still block at their end).
 - Todoist project 'PCS Move Money App' tracks Matt's tasks.
 
 ## Phase 2 status (started early at Matt's direction)
 - app/MoveCore: rules/content/deadline/coverage engine — compiles, 10 tests pass (Linux Swift 6.0.3 at /opt/swift).
-- app/MoveMoney.swiftpm: SwiftUI onboarding, home/timeline, stage checklist + tips, deadlines, settings. NOT compiled yet (needs Mac/Xcode).
+- app/MoveMoney.swiftpm: SwiftUI onboarding, home/timeline, stage checklist + tips, deadlines, settings. Builds in Xcode 27.2 and runs on the iPhone 18 Pro simulator (iOS 27.2), 2026-12-01; draft tips load with source labels. Not yet run on Matt's iPhone (not connected to Xcode).
+- Fix: MoveCore resource folder renamed Resources -> ContentData (iOS codesign rejected a folder named Resources).
 - Release builds show only verified+approved tips; debug shows drafts labeled.
 - Mac Remote Control: folder 'pscapp' listed but not offered to cloud (reason unknown; try updating Claude app).
 
